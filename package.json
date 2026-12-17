@@ -12,7 +12,12 @@
     "agent": "tsx src/cli.ts",
     "typecheck": "tsc --noEmit -p .",
     "test": "vitest run",
-    "mcp": "tsx src/mcp/server.ts"
+    "mcp": "tsx src/mcp/server.ts",
+    "dev": "tsx src/server/index.ts",
+    "build": "vite build",
+    "start": "NODE_ENV=production tsx src/server/index.ts",
+    "screenshots": "tsx scripts/screenshots.ts",
+    "eval": "tsx evals/run.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.22.0",
