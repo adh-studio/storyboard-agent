@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "title": "Stackline: 25s tech teaser (9:16)",
+  "brief": "25s explainer for an AI developer platform called Stackline, tech, vertical",
+  "format": "9:16",
+  "fps": 30,
+  "durationSec": 25,
+  "style": "tech",
+  "palette": {
+    "background": "#090d1a",
+    "surface": "#151b2d",
+    "primary": "#3149ec",
+    "accent": "#f55cf0",
+    "text": "#f1f3f8",
+    "onPrimary": "#ffffff"
+  },
+  "brand": {
+    "name": "Stackline",
+    "tagline": "Work, without the noise."
+  },
+  "audio": {
+    "enabled": true,
+    "bpm": 108
+  },
+  "mockupRows": [
+    "Launch checklist",
+    "Design review, 2pm",
+    "Q3 roadmap"
+  ],
+  "scenes": [
+    {
+      "id": "01-hook",
+      "kind": "hook",
+      "durationSec": 3.333333,
+      "headline": "Ship more. Meet less.",
+      "visual": "grid",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "slide",
+        "durationSec": 0.4
+      }
+    },
+    {
+      "id": "02-feature",
+      "kind": "feature",
+      "durationSec": 4.444444,
+      "headline": "Automate the busywork.",
+      "subline": "Rules that run while you focus.",
+      "visual": "phone",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.4
+      }
+    },
+    {
+      "id": "03-feature",
+      "kind": "feature",
+      "durationSec": 5,
+      "headline": "Know what's next.",
+      "subline": "A daily plan built from your priorities.",
+      "visual": "phone",
+      "background": "surface",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "slide",
+        "durationSec": 0.4
+      }
+    },
+    {
+      "id": "04-stat",
+      "kind": "stat",
+      "durationSec": 3.333333,
+      "headline": "saved per person, every week",
+      "stat": {
+        "value": 6,
+        "suffix": "h"
+      },
+      "visual": "bars",
+      "background": "base",
+      "textScale": 0.94,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.4
+      }
+    },
+    {
+      "id": "05-list",
+      "kind": "list",
+      "durationSec": 4.444444,
+      "headline": "Built for focus",
+      "items": [
+        "Shared boards",
+        "Smart automations",
+        "Daily plans"
+      ],
+      "visual": "chips",
+      "background": "surface",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "slide",
+        "durationSec": 0.4
+      }
+    },
+    {
+      "id": "06-cta",
+      "kind": "cta",
+      "durationSec": 4.444444,
+      "headline": "Try Stackline today",
+      "subline": "Free for teams up to 10",
+      "visual": "grid",
+      "background": "primary",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.4
+      }
+    }
+  ]
+}

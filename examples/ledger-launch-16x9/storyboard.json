@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "title": "Ledger: 20s minimal teaser (16:9)",
+  "brief": "20s launch film for a budgeting app called Ledger, calm and premium, 16:9",
+  "format": "16:9",
+  "fps": 30,
+  "durationSec": 20,
+  "style": "minimal",
+  "palette": {
+    "background": "#eff5f5",
+    "surface": "#fcfdfd",
+    "primary": "#346555",
+    "accent": "#70c5cd",
+    "text": "#1a2320",
+    "onPrimary": "#f5fafa"
+  },
+  "brand": {
+    "name": "Ledger",
+    "tagline": "Money, made calm."
+  },
+  "audio": {
+    "enabled": true,
+    "bpm": 84
+  },
+  "mockupRows": [
+    "Groceries  -42.10",
+    "Salary  +2,450.00",
+    "Savings  +120.00"
+  ],
+  "scenes": [
+    {
+      "id": "01-hook",
+      "kind": "hook",
+      "durationSec": 2.857143,
+      "headline": "Money, made calm.",
+      "visual": "rings",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.7
+      }
+    },
+    {
+      "id": "02-feature",
+      "kind": "feature",
+      "durationSec": 5,
+      "headline": "Every account, one view.",
+      "subline": "Balances and bills, synced in real time.",
+      "visual": "phone",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.7
+      }
+    },
+    {
+      "id": "03-feature",
+      "kind": "feature",
+      "durationSec": 5,
+      "headline": "Budgets that set themselves.",
+      "subline": "Smart limits based on how you spend.",
+      "visual": "phone",
+      "background": "surface",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.7
+      }
+    },
+    {
+      "id": "04-stat",
+      "kind": "stat",
+      "durationSec": 2.857143,
+      "headline": "saved in the first month",
+      "stat": {
+        "value": 312,
+        "prefix": "€"
+      },
+      "visual": "bars",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.7
+      }
+    },
+    {
+      "id": "05-cta",
+      "kind": "cta",
+      "durationSec": 4.285714,
+      "headline": "Try Ledger free",
+      "subline": "Set up in under two minutes",
+      "visual": "rings",
+      "background": "primary",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "fade",
+        "durationSec": 0.7
+      }
+    }
+  ]
+}

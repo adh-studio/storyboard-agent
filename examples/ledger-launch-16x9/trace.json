@@ -1,0 +1,342 @@
+{
+  "runId": "2026-12-17T11-49-40-2vdwk",
+  "brief": "20s launch film for a budgeting app called Ledger, calm and premium, 16:9",
+  "planner": {
+    "name": "deterministic"
+  },
+  "options": {
+    "render": true,
+    "scale": 1,
+    "maxRenders": 3,
+    "maxPlanRevisions": 4
+  },
+  "createdAt": "2026-12-17T11:49:40.405Z",
+  "steps": [
+    {
+      "index": 0,
+      "kind": "parse",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:40.405Z",
+      "durationMs": 1,
+      "status": "ok",
+      "summary": "20s 16:9 minimal, category finance, brand Ledger, music on",
+      "data": {
+        "text": "20s launch film for a budgeting app called Ledger, calm and premium, 16:9",
+        "format": "16:9",
+        "durationSec": 20,
+        "style": "minimal",
+        "audio": true,
+        "category": "finance",
+        "subject": "budgeting app called ledger",
+        "productNoun": "app",
+        "brandName": "Ledger",
+        "sources": {
+          "format": "brief",
+          "durationSec": "brief",
+          "style": "brief",
+          "audio": "default",
+          "category": "brief"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "kind": "plan",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:40.406Z",
+      "durationMs": 1,
+      "status": "ok",
+      "summary": "deterministic planner drafted 5 scenes",
+      "data": {
+        "version": 1,
+        "title": "Ledger: 20s minimal teaser (16:9)",
+        "brief": "20s launch film for a budgeting app called Ledger, calm and premium, 16:9",
+        "format": "16:9",
+        "fps": 30,
+        "durationSec": 20,
+        "style": "minimal",
+        "palette": {
+          "background": "#eff5f5",
+          "surface": "#fcfdfd",
+          "primary": "#346555",
+          "accent": "#70c5cd",
+          "text": "#1a2320",
+          "onPrimary": "#f5fafa"
+        },
+        "brand": {
+          "name": "Ledger",
+          "tagline": "Money, made calm."
+        },
+        "audio": {
+          "enabled": true,
+          "bpm": 84
+        },
+        "mockupRows": [
+          "Groceries  -42.10",
+          "Salary  +2,450.00",
+          "Savings  +120.00"
+        ],
+        "scenes": [
+          {
+            "id": "01-hook",
+            "kind": "hook",
+            "durationSec": 2.857143,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "fade",
+              "durationSec": 0.7
+            },
+            "headline": "Money, made calm.",
+            "visual": "rings",
+            "background": "base"
+          },
+          {
+            "id": "02-feature",
+            "kind": "feature",
+            "durationSec": 5,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "fade",
+              "durationSec": 0.7
+            },
+            "headline": "Every account, one view.",
+            "subline": "Balances and bills, synced in real time.",
+            "visual": "phone",
+            "background": "base"
+          },
+          {
+            "id": "03-feature",
+            "kind": "feature",
+            "durationSec": 5,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "fade",
+              "durationSec": 0.7
+            },
+            "headline": "Budgets that set themselves.",
+            "subline": "Smart limits based on how you spend.",
+            "visual": "phone",
+            "background": "surface"
+          },
+          {
+            "id": "04-stat",
+            "kind": "stat",
+            "durationSec": 2.857143,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "fade",
+              "durationSec": 0.7
+            },
+            "headline": "saved in the first month",
+            "stat": {
+              "value": 312,
+              "prefix": "€"
+            },
+            "visual": "bars",
+            "background": "base"
+          },
+          {
+            "id": "05-cta",
+            "kind": "cta",
+            "durationSec": 4.285714,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "fade",
+              "durationSec": 0.7
+            },
+            "headline": "Try Ledger free",
+            "subline": "Set up in under two minutes",
+            "visual": "rings",
+            "background": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "kind": "schema",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:40.407Z",
+      "durationMs": 2,
+      "status": "ok",
+      "summary": "Shot list matches the schema"
+    },
+    {
+      "index": 3,
+      "kind": "guardrails",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:40.417Z",
+      "durationMs": 0,
+      "status": "ok",
+      "summary": "All 7 checks passed",
+      "data": {
+        "passed": true,
+        "issues": [],
+        "checks": [
+          {
+            "name": "total duration",
+            "passed": true
+          },
+          {
+            "name": "scene structure",
+            "passed": true
+          },
+          {
+            "name": "readability",
+            "passed": true
+          },
+          {
+            "name": "contrast",
+            "passed": true
+          },
+          {
+            "name": "safe area",
+            "passed": true
+          },
+          {
+            "name": "transitions",
+            "passed": true
+          },
+          {
+            "name": "beat sync",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "kind": "render",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:49:40.630Z",
+      "durationMs": 11383,
+      "status": "ok",
+      "summary": "600 frames at 1920x1080 in 11.4s",
+      "data": {
+        "videoPath": "runs/2026-12-17T11-49-40-2vdwk/video.mp4",
+        "audioPath": "runs/2026-12-17T11-49-40-2vdwk/music.wav",
+        "width": 1920,
+        "height": 1080,
+        "frames": 600,
+        "elapsedMs": 11382,
+        "layout": "5 scenes measured",
+        "browserErrors": []
+      }
+    },
+    {
+      "index": 5,
+      "kind": "qa",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:49:52.013Z",
+      "durationMs": 422,
+      "status": "ok",
+      "summary": "All 4 QA checks passed",
+      "data": {
+        "passed": true,
+        "issues": [],
+        "checks": [
+          {
+            "name": "container",
+            "passed": true,
+            "detail": "h264 1920x1080, 20.00s"
+          },
+          {
+            "name": "blank frames",
+            "passed": true,
+            "detail": "40 frames sampled, 0 blank"
+          },
+          {
+            "name": "text layout",
+            "passed": true,
+            "detail": "5/5 scenes measured, max fill 0.872"
+          },
+          {
+            "name": "audio sync",
+            "passed": true,
+            "detail": "4/4 cuts on an audio onset (30 onsets detected)"
+          }
+        ],
+        "metrics": {
+          "sizeBytes": 2468198,
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080,
+          "durationSec": 20,
+          "sampledFrames": 40,
+          "minFrameStd": 13.82,
+          "blankFrames": [],
+          "layoutScenes": 5,
+          "maxTextRatio": 0.872,
+          "cutsOnBeat": 4,
+          "cuts": 4
+        }
+      }
+    },
+    {
+      "index": 6,
+      "kind": "report",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:49:52.436Z",
+      "durationMs": 288,
+      "status": "ok",
+      "summary": "Rendered and passed QA after 1 render(s)",
+      "data": {
+        "runId": "2026-12-17T11-49-40-2vdwk",
+        "passed": true,
+        "headline": "Rendered and passed QA after 1 render(s)",
+        "planner": "deterministic",
+        "renders": 1,
+        "revisions": 0,
+        "guardrailsFirstPass": true,
+        "guardrailsPassed": true,
+        "qaPassed": true,
+        "qaFirstPass": true,
+        "remainingIssues": [],
+        "video": {
+          "file": "video.mp4",
+          "sizeBytes": 2468198,
+          "durationSec": 20,
+          "width": 1920,
+          "height": 1080
+        },
+        "contactSheet": "sheet.png",
+        "totalMs": 11809,
+        "scenes": [
+          {
+            "id": "01-hook",
+            "kind": "hook",
+            "durationSec": 2.86,
+            "headline": "Money, made calm."
+          },
+          {
+            "id": "02-feature",
+            "kind": "feature",
+            "durationSec": 5,
+            "headline": "Every account, one view."
+          },
+          {
+            "id": "03-feature",
+            "kind": "feature",
+            "durationSec": 5,
+            "headline": "Budgets that set themselves."
+          },
+          {
+            "id": "04-stat",
+            "kind": "stat",
+            "durationSec": 2.86,
+            "headline": "saved in the first month"
+          },
+          {
+            "id": "05-cta",
+            "kind": "cta",
+            "durationSec": 4.29,
+            "headline": "Try Ledger free"
+          }
+        ]
+      }
+    }
+  ],
+  "storyboardVersions": [
+    "storyboard.v1.json"
+  ]
+}

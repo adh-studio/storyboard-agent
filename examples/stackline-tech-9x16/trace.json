@@ -1,0 +1,581 @@
+{
+  "runId": "2026-12-17T11-49-59-mvrms",
+  "brief": "25s explainer for an AI developer platform called Stackline, tech, vertical",
+  "planner": {
+    "name": "deterministic"
+  },
+  "options": {
+    "render": true,
+    "scale": 1,
+    "maxRenders": 3,
+    "maxPlanRevisions": 4
+  },
+  "createdAt": "2026-12-17T11:49:59.896Z",
+  "steps": [
+    {
+      "index": 0,
+      "kind": "parse",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:59.896Z",
+      "durationMs": 0,
+      "status": "ok",
+      "summary": "25s 9:16 tech, category productivity, brand Stackline, music on",
+      "data": {
+        "text": "25s explainer for an AI developer platform called Stackline, tech, vertical",
+        "format": "9:16",
+        "durationSec": 25,
+        "style": "tech",
+        "audio": true,
+        "category": "productivity",
+        "subject": "ai developer platform called stackline",
+        "productNoun": "platform",
+        "brandName": "Stackline",
+        "sources": {
+          "format": "brief",
+          "durationSec": "brief",
+          "style": "brief",
+          "audio": "default",
+          "category": "brief"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "kind": "plan",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:59.897Z",
+      "durationMs": 0,
+      "status": "ok",
+      "summary": "deterministic planner drafted 6 scenes",
+      "data": {
+        "version": 1,
+        "title": "Stackline: 25s tech teaser (9:16)",
+        "brief": "25s explainer for an AI developer platform called Stackline, tech, vertical",
+        "format": "9:16",
+        "fps": 30,
+        "durationSec": 25,
+        "style": "tech",
+        "palette": {
+          "background": "#090d1a",
+          "surface": "#151b2d",
+          "primary": "#4d62ef",
+          "accent": "#f55cf0",
+          "text": "#f1f3f8",
+          "onPrimary": "#070b18"
+        },
+        "brand": {
+          "name": "Stackline",
+          "tagline": "Work, without the noise."
+        },
+        "audio": {
+          "enabled": true,
+          "bpm": 108
+        },
+        "mockupRows": [
+          "Launch checklist",
+          "Design review, 2pm",
+          "Q3 roadmap"
+        ],
+        "scenes": [
+          {
+            "id": "01-hook",
+            "kind": "hook",
+            "durationSec": 3.333333,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "slide",
+              "durationSec": 0.4
+            },
+            "headline": "Ship more. Meet less.",
+            "visual": "grid",
+            "background": "base"
+          },
+          {
+            "id": "02-feature",
+            "kind": "feature",
+            "durationSec": 4.444444,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "fade",
+              "durationSec": 0.4
+            },
+            "headline": "Automate the busywork.",
+            "subline": "Rules that run while you focus.",
+            "visual": "phone",
+            "background": "base"
+          },
+          {
+            "id": "03-feature",
+            "kind": "feature",
+            "durationSec": 5,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "slide",
+              "durationSec": 0.4
+            },
+            "headline": "Know what's next.",
+            "subline": "A daily plan built from your priorities.",
+            "visual": "phone",
+            "background": "surface"
+          },
+          {
+            "id": "04-stat",
+            "kind": "stat",
+            "durationSec": 3.333333,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "fade",
+              "durationSec": 0.4
+            },
+            "headline": "saved per person, every week",
+            "stat": {
+              "value": 6,
+              "suffix": "h"
+            },
+            "visual": "bars",
+            "background": "base"
+          },
+          {
+            "id": "05-list",
+            "kind": "list",
+            "durationSec": 4.444444,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "slide",
+              "durationSec": 0.4
+            },
+            "headline": "Built for focus",
+            "items": [
+              "Shared boards",
+              "Smart automations",
+              "Daily plans"
+            ],
+            "visual": "chips",
+            "background": "surface"
+          },
+          {
+            "id": "06-cta",
+            "kind": "cta",
+            "durationSec": 4.444444,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "fade",
+              "durationSec": 0.4
+            },
+            "headline": "Try Stackline today",
+            "subline": "Free for teams up to 10",
+            "visual": "grid",
+            "background": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "kind": "schema",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:59.897Z",
+      "durationMs": 2,
+      "status": "ok",
+      "summary": "Shot list matches the schema"
+    },
+    {
+      "index": 3,
+      "kind": "guardrails",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:59.908Z",
+      "durationMs": 0,
+      "status": "fail",
+      "summary": "1 errors: LOW_CONTRAST [06-cta]",
+      "data": {
+        "passed": false,
+        "issues": [
+          {
+            "code": "LOW_CONTRAST",
+            "severity": "error",
+            "sceneId": "06-cta",
+            "message": "Body text contrast 3.37:1 is below 4.5:1.",
+            "data": {
+              "ratio": 3.368962882179942,
+              "min": 4.5,
+              "target": "body"
+            }
+          }
+        ],
+        "checks": [
+          {
+            "name": "total duration",
+            "passed": true
+          },
+          {
+            "name": "scene structure",
+            "passed": true
+          },
+          {
+            "name": "readability",
+            "passed": true
+          },
+          {
+            "name": "contrast",
+            "passed": false
+          },
+          {
+            "name": "safe area",
+            "passed": true
+          },
+          {
+            "name": "transitions",
+            "passed": true
+          },
+          {
+            "name": "beat sync",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "kind": "revise",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:59.908Z",
+      "durationMs": 4,
+      "status": "ok",
+      "summary": "2 change(s)",
+      "data": {
+        "changes": [
+          "palette.onPrimary: #070b18 -> #ffffff for contrast on primary (Body text contrast 3.37:1 is below 4.5:1.)",
+          "palette.primary: #4d62ef -> #3149ec so text stays readable on it."
+        ],
+        "fixing": [
+          "LOW_CONTRAST [06-cta]"
+        ],
+        "version": "v2"
+      }
+    },
+    {
+      "index": 5,
+      "kind": "guardrails",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:59.913Z",
+      "durationMs": 0,
+      "status": "ok",
+      "summary": "All 7 checks passed",
+      "data": {
+        "passed": true,
+        "issues": [],
+        "checks": [
+          {
+            "name": "total duration",
+            "passed": true
+          },
+          {
+            "name": "scene structure",
+            "passed": true
+          },
+          {
+            "name": "readability",
+            "passed": true
+          },
+          {
+            "name": "contrast",
+            "passed": true
+          },
+          {
+            "name": "safe area",
+            "passed": true
+          },
+          {
+            "name": "transitions",
+            "passed": true
+          },
+          {
+            "name": "beat sync",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "kind": "render",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:50:00.043Z",
+      "durationMs": 14058,
+      "status": "ok",
+      "summary": "750 frames at 1080x1920 in 14.1s",
+      "data": {
+        "videoPath": "runs/2026-12-17T11-49-59-mvrms/video.mp4",
+        "audioPath": "runs/2026-12-17T11-49-59-mvrms/music.wav",
+        "width": 1080,
+        "height": 1920,
+        "frames": 750,
+        "elapsedMs": 14057,
+        "layout": "6 scenes measured",
+        "browserErrors": []
+      }
+    },
+    {
+      "index": 7,
+      "kind": "qa",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:50:14.101Z",
+      "durationMs": 320,
+      "status": "fail",
+      "summary": "1 QA errors: TEXT_OVERFLOW [04-stat]",
+      "data": {
+        "passed": false,
+        "issues": [
+          {
+            "code": "TEXT_OVERFLOW",
+            "severity": "error",
+            "sceneId": "04-stat",
+            "message": "Text block measures 629x556 in a 896x553 box.",
+            "data": {
+              "ratio": 1.0054249547920433
+            }
+          }
+        ],
+        "checks": [
+          {
+            "name": "container",
+            "passed": true,
+            "detail": "h264 1080x1920, 25.00s"
+          },
+          {
+            "name": "blank frames",
+            "passed": true,
+            "detail": "50 frames sampled, 0 blank"
+          },
+          {
+            "name": "text layout",
+            "passed": false,
+            "detail": "6/6 scenes measured, max fill 1.005"
+          },
+          {
+            "name": "audio sync",
+            "passed": true,
+            "detail": "5/5 cuts on an audio onset (49 onsets detected)"
+          }
+        ],
+        "metrics": {
+          "sizeBytes": 3360089,
+          "codec": "h264",
+          "width": 1080,
+          "height": 1920,
+          "durationSec": 25,
+          "sampledFrames": 50,
+          "minFrameStd": 4.89,
+          "blankFrames": [],
+          "layoutScenes": 6,
+          "maxTextRatio": 1.005,
+          "cutsOnBeat": 5,
+          "cuts": 5
+        }
+      }
+    },
+    {
+      "index": 8,
+      "kind": "revise",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:50:14.421Z",
+      "durationMs": 0,
+      "status": "ok",
+      "summary": "1 change(s)",
+      "data": {
+        "changes": [
+          "04-stat: text scale 1 -> 0.94 (measured overflow 102%)."
+        ],
+        "fixing": [
+          "TEXT_OVERFLOW [04-stat]"
+        ],
+        "version": "v3"
+      }
+    },
+    {
+      "index": 9,
+      "kind": "guardrails",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:50:14.422Z",
+      "durationMs": 0,
+      "status": "ok",
+      "summary": "All 7 checks passed",
+      "data": {
+        "passed": true,
+        "issues": [],
+        "checks": [
+          {
+            "name": "total duration",
+            "passed": true
+          },
+          {
+            "name": "scene structure",
+            "passed": true
+          },
+          {
+            "name": "readability",
+            "passed": true
+          },
+          {
+            "name": "contrast",
+            "passed": true
+          },
+          {
+            "name": "safe area",
+            "passed": true
+          },
+          {
+            "name": "transitions",
+            "passed": true
+          },
+          {
+            "name": "beat sync",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "kind": "render",
+      "iteration": 2,
+      "startedAt": "2026-12-17T11:50:14.422Z",
+      "durationMs": 13937,
+      "status": "ok",
+      "summary": "750 frames at 1080x1920 in 13.9s",
+      "data": {
+        "videoPath": "runs/2026-12-17T11-49-59-mvrms/video.mp4",
+        "audioPath": "runs/2026-12-17T11-49-59-mvrms/music.wav",
+        "width": 1080,
+        "height": 1920,
+        "frames": 750,
+        "elapsedMs": 13937,
+        "layout": "6 scenes measured",
+        "browserErrors": []
+      }
+    },
+    {
+      "index": 11,
+      "kind": "qa",
+      "iteration": 2,
+      "startedAt": "2026-12-17T11:50:28.359Z",
+      "durationMs": 308,
+      "status": "ok",
+      "summary": "All 4 QA checks passed",
+      "data": {
+        "passed": true,
+        "issues": [],
+        "checks": [
+          {
+            "name": "container",
+            "passed": true,
+            "detail": "h264 1080x1920, 25.00s"
+          },
+          {
+            "name": "blank frames",
+            "passed": true,
+            "detail": "50 frames sampled, 0 blank"
+          },
+          {
+            "name": "text layout",
+            "passed": true,
+            "detail": "6/6 scenes measured, max fill 1"
+          },
+          {
+            "name": "audio sync",
+            "passed": true,
+            "detail": "5/5 cuts on an audio onset (49 onsets detected)"
+          }
+        ],
+        "metrics": {
+          "sizeBytes": 3352308,
+          "codec": "h264",
+          "width": 1080,
+          "height": 1920,
+          "durationSec": 25,
+          "sampledFrames": 50,
+          "minFrameStd": 4.87,
+          "blankFrames": [],
+          "layoutScenes": 6,
+          "maxTextRatio": 1,
+          "cutsOnBeat": 5,
+          "cuts": 5
+        }
+      }
+    },
+    {
+      "index": 12,
+      "kind": "report",
+      "iteration": 2,
+      "startedAt": "2026-12-17T11:50:28.667Z",
+      "durationMs": 279,
+      "status": "ok",
+      "summary": "Rendered and passed QA after 2 render(s)",
+      "data": {
+        "runId": "2026-12-17T11-49-59-mvrms",
+        "passed": true,
+        "headline": "Rendered and passed QA after 2 render(s)",
+        "planner": "deterministic",
+        "renders": 2,
+        "revisions": 2,
+        "guardrailsFirstPass": false,
+        "guardrailsPassed": true,
+        "qaPassed": true,
+        "qaFirstPass": false,
+        "remainingIssues": [],
+        "video": {
+          "file": "video.mp4",
+          "sizeBytes": 3352308,
+          "durationSec": 25,
+          "width": 1080,
+          "height": 1920
+        },
+        "contactSheet": "sheet.png",
+        "totalMs": 28629,
+        "scenes": [
+          {
+            "id": "01-hook",
+            "kind": "hook",
+            "durationSec": 3.33,
+            "headline": "Ship more. Meet less."
+          },
+          {
+            "id": "02-feature",
+            "kind": "feature",
+            "durationSec": 4.44,
+            "headline": "Automate the busywork."
+          },
+          {
+            "id": "03-feature",
+            "kind": "feature",
+            "durationSec": 5,
+            "headline": "Know what's next."
+          },
+          {
+            "id": "04-stat",
+            "kind": "stat",
+            "durationSec": 3.33,
+            "headline": "saved per person, every week"
+          },
+          {
+            "id": "05-list",
+            "kind": "list",
+            "durationSec": 4.44,
+            "headline": "Built for focus"
+          },
+          {
+            "id": "06-cta",
+            "kind": "cta",
+            "durationSec": 4.44,
+            "headline": "Try Stackline today"
+          }
+        ]
+      }
+    }
+  ],
+  "storyboardVersions": [
+    "storyboard.v1.json",
+    "storyboard.v2.json",
+    "storyboard.v3.json"
+  ]
+}

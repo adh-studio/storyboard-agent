@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "title": "Brewly: 30s playful teaser (9:16)",
+  "brief": "30s product teaser for a coffee app, playful, 9:16",
+  "format": "9:16",
+  "fps": 30,
+  "durationSec": 30,
+  "style": "playful",
+  "palette": {
+    "background": "#fdf3e7",
+    "surface": "#fefdfb",
+    "primary": "#ef7c2e",
+    "accent": "#49c8df",
+    "text": "#141734",
+    "onPrimary": "#151515"
+  },
+  "brand": {
+    "name": "Brewly",
+    "tagline": "Your morning, sorted."
+  },
+  "audio": {
+    "enabled": true,
+    "bpm": 116
+  },
+  "mockupRows": [
+    "Oat flat white",
+    "Cinnamon bun",
+    "Cold brew, large"
+  ],
+  "scenes": [
+    {
+      "id": "01-hook",
+      "kind": "hook",
+      "durationSec": 3.62069,
+      "headline": "Coffee, minus the queue.",
+      "visual": "orbs",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "slide",
+        "durationSec": 0.5
+      }
+    },
+    {
+      "id": "02-feature",
+      "kind": "feature",
+      "durationSec": 6.206897,
+      "headline": "Every tenth cup is on us.",
+      "subline": "Stamps fill up on their own.",
+      "visual": "phone",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "wipe",
+        "durationSec": 0.5
+      }
+    },
+    {
+      "id": "03-feature",
+      "kind": "feature",
+      "durationSec": 6.206897,
+      "headline": "Order ahead. Skip the line.",
+      "subline": "Your usual is ready when you walk in.",
+      "visual": "phone",
+      "background": "surface",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "slide",
+        "durationSec": 0.5
+      }
+    },
+    {
+      "id": "04-stat",
+      "kind": "stat",
+      "durationSec": 3.62069,
+      "headline": "from tap to cup",
+      "stat": {
+        "value": 90,
+        "suffix": "s"
+      },
+      "visual": "bars",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "wipe",
+        "durationSec": 0.5
+      }
+    },
+    {
+      "id": "05-list",
+      "kind": "list",
+      "durationSec": 6.206897,
+      "headline": "Made for regulars",
+      "items": [
+        "Order ahead",
+        "Earn free cups",
+        "Find a café nearby"
+      ],
+      "visual": "chips",
+      "background": "surface",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "slide",
+        "durationSec": 0.5
+      }
+    },
+    {
+      "id": "06-cta",
+      "kind": "cta",
+      "durationSec": 4.137931,
+      "headline": "Get Brewly",
+      "subline": "Free on iOS and Android",
+      "visual": "orbs",
+      "background": "primary",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "wipe",
+        "durationSec": 0.5
+      }
+    }
+  ]
+}

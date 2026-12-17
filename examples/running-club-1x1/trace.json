@@ -1,0 +1,441 @@
+{
+  "runId": "2026-12-17T11-49-53-7y72b",
+  "brief": "15s square ad for a running club app, bold and energetic",
+  "planner": {
+    "name": "deterministic"
+  },
+  "options": {
+    "render": true,
+    "scale": 1,
+    "maxRenders": 3,
+    "maxPlanRevisions": 4
+  },
+  "createdAt": "2026-12-17T11:49:53.149Z",
+  "steps": [
+    {
+      "index": 0,
+      "kind": "parse",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:53.149Z",
+      "durationMs": 1,
+      "status": "ok",
+      "summary": "15s 1:1 bold, category fitness, music on",
+      "data": {
+        "text": "15s square ad for a running club app, bold and energetic",
+        "format": "1:1",
+        "durationSec": 15,
+        "style": "bold",
+        "audio": true,
+        "category": "fitness",
+        "subject": "running club app",
+        "productNoun": "club",
+        "sources": {
+          "format": "brief",
+          "durationSec": "brief",
+          "style": "brief",
+          "audio": "default",
+          "category": "brief"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "kind": "plan",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:53.150Z",
+      "durationMs": 1,
+      "status": "ok",
+      "summary": "deterministic planner drafted 5 scenes",
+      "data": {
+        "version": 1,
+        "title": "Pulse: 15s bold teaser (1:1)",
+        "brief": "15s square ad for a running club app, bold and energetic",
+        "format": "1:1",
+        "fps": 30,
+        "durationSec": 15,
+        "style": "bold",
+        "palette": {
+          "background": "#0f1215",
+          "surface": "#1d2226",
+          "primary": "#f63528",
+          "accent": "#ffdb3d",
+          "text": "#f6f8f9",
+          "onPrimary": "#1f0c0a"
+        },
+        "brand": {
+          "name": "Pulse",
+          "tagline": "Stop guessing. Start training."
+        },
+        "audio": {
+          "enabled": true,
+          "bpm": 128
+        },
+        "mockupRows": [
+          "Tempo run, 6 km",
+          "Upper body, 40 min",
+          "Mobility, 15 min"
+        ],
+        "scenes": [
+          {
+            "id": "01-hook",
+            "kind": "hook",
+            "durationSec": 2.8125,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "wipe",
+              "durationSec": 0.34
+            },
+            "headline": "Train like you mean it.",
+            "visual": "orbs",
+            "background": "base"
+          },
+          {
+            "id": "02-feature",
+            "kind": "feature",
+            "durationSec": 3.75,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "slide",
+              "durationSec": 0.34
+            },
+            "headline": "Plans that adapt to you.",
+            "subline": "Every session adjusts to how you recover.",
+            "visual": "phone",
+            "background": "base"
+          },
+          {
+            "id": "03-feature",
+            "kind": "feature",
+            "durationSec": 3.28125,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "wipe",
+              "durationSec": 0.34
+            },
+            "headline": "Real coaching, in your pocket.",
+            "subline": "Form tips and pacing, live.",
+            "visual": "phone",
+            "background": "surface"
+          },
+          {
+            "id": "04-stat",
+            "kind": "stat",
+            "durationSec": 2.34375,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "slide",
+              "durationSec": 0.34
+            },
+            "headline": "more consistent training",
+            "stat": {
+              "value": 3,
+              "suffix": "x"
+            },
+            "visual": "bars",
+            "background": "base"
+          },
+          {
+            "id": "05-cta",
+            "kind": "cta",
+            "durationSec": 2.8125,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "wipe",
+              "durationSec": 0.34
+            },
+            "headline": "Start with Pulse",
+            "subline": "First month free",
+            "visual": "orbs",
+            "background": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "kind": "schema",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:53.151Z",
+      "durationMs": 2,
+      "status": "ok",
+      "summary": "Shot list matches the schema"
+    },
+    {
+      "index": 3,
+      "kind": "guardrails",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:53.162Z",
+      "durationMs": 0,
+      "status": "fail",
+      "summary": "3 errors: READING_TIME [02-feature], READING_TIME [03-feature], LOW_CONTRAST [05-cta]",
+      "data": {
+        "passed": false,
+        "issues": [
+          {
+            "code": "READING_TIME",
+            "severity": "error",
+            "sceneId": "02-feature",
+            "message": "12 words need 4.1s on screen, the scene has 3.8s.",
+            "data": {
+              "need": 4.129411764705882,
+              "have": 3.75,
+              "words": 12
+            }
+          },
+          {
+            "code": "READING_TIME",
+            "severity": "error",
+            "sceneId": "03-feature",
+            "message": "10 words need 3.5s on screen, the scene has 3.3s.",
+            "data": {
+              "need": 3.5411764705882356,
+              "have": 3.28125,
+              "words": 10
+            }
+          },
+          {
+            "code": "LOW_CONTRAST",
+            "severity": "error",
+            "sceneId": "05-cta",
+            "message": "Body text contrast 3.90:1 is below 4.5:1.",
+            "data": {
+              "ratio": 3.902476799295271,
+              "min": 4.5,
+              "target": "body"
+            }
+          }
+        ],
+        "checks": [
+          {
+            "name": "total duration",
+            "passed": true
+          },
+          {
+            "name": "scene structure",
+            "passed": true
+          },
+          {
+            "name": "readability",
+            "passed": false
+          },
+          {
+            "name": "contrast",
+            "passed": false
+          },
+          {
+            "name": "safe area",
+            "passed": true
+          },
+          {
+            "name": "transitions",
+            "passed": true
+          },
+          {
+            "name": "beat sync",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "kind": "revise",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:53.162Z",
+      "durationMs": 1,
+      "status": "ok",
+      "summary": "3 change(s)",
+      "data": {
+        "changes": [
+          "palette.onPrimary: #1f0c0a -> #000000 for contrast on primary (Body text contrast 3.90:1 is below 4.5:1.)",
+          "02-feature: borrowed 1 beat(s) from scenes with spare time.",
+          "03-feature: borrowed 1 beat(s) from scenes with spare time."
+        ],
+        "fixing": [
+          "READING_TIME [02-feature]",
+          "READING_TIME [03-feature]",
+          "LOW_CONTRAST [05-cta]"
+        ],
+        "version": "v2"
+      }
+    },
+    {
+      "index": 5,
+      "kind": "guardrails",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:53.164Z",
+      "durationMs": 0,
+      "status": "ok",
+      "summary": "All 7 checks passed",
+      "data": {
+        "passed": true,
+        "issues": [],
+        "checks": [
+          {
+            "name": "total duration",
+            "passed": true
+          },
+          {
+            "name": "scene structure",
+            "passed": true
+          },
+          {
+            "name": "readability",
+            "passed": true
+          },
+          {
+            "name": "contrast",
+            "passed": true
+          },
+          {
+            "name": "safe area",
+            "passed": true
+          },
+          {
+            "name": "transitions",
+            "passed": true
+          },
+          {
+            "name": "beat sync",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "kind": "render",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:49:53.370Z",
+      "durationMs": 5920,
+      "status": "ok",
+      "summary": "450 frames at 1080x1080 in 5.9s",
+      "data": {
+        "videoPath": "runs/2026-12-17T11-49-53-7y72b/video.mp4",
+        "audioPath": "runs/2026-12-17T11-49-53-7y72b/music.wav",
+        "width": 1080,
+        "height": 1080,
+        "frames": 450,
+        "elapsedMs": 5919,
+        "layout": "5 scenes measured",
+        "browserErrors": []
+      }
+    },
+    {
+      "index": 7,
+      "kind": "qa",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:49:59.290Z",
+      "durationMs": 181,
+      "status": "ok",
+      "summary": "All 4 QA checks passed",
+      "data": {
+        "passed": true,
+        "issues": [],
+        "checks": [
+          {
+            "name": "container",
+            "passed": true,
+            "detail": "h264 1080x1080, 15.00s"
+          },
+          {
+            "name": "blank frames",
+            "passed": true,
+            "detail": "30 frames sampled, 0 blank"
+          },
+          {
+            "name": "text layout",
+            "passed": true,
+            "detail": "5/5 scenes measured, max fill 0.982"
+          },
+          {
+            "name": "audio sync",
+            "passed": true,
+            "detail": "4/4 cuts on an audio onset (46 onsets detected)"
+          }
+        ],
+        "metrics": {
+          "sizeBytes": 1369168,
+          "codec": "h264",
+          "width": 1080,
+          "height": 1080,
+          "durationSec": 15,
+          "sampledFrames": 30,
+          "minFrameStd": 13.7,
+          "blankFrames": [],
+          "layoutScenes": 5,
+          "maxTextRatio": 0.982,
+          "cutsOnBeat": 4,
+          "cuts": 4
+        }
+      }
+    },
+    {
+      "index": 8,
+      "kind": "report",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:49:59.471Z",
+      "durationMs": 145,
+      "status": "ok",
+      "summary": "Rendered and passed QA after 1 render(s)",
+      "data": {
+        "runId": "2026-12-17T11-49-53-7y72b",
+        "passed": true,
+        "headline": "Rendered and passed QA after 1 render(s)",
+        "planner": "deterministic",
+        "renders": 1,
+        "revisions": 1,
+        "guardrailsFirstPass": false,
+        "guardrailsPassed": true,
+        "qaPassed": true,
+        "qaFirstPass": true,
+        "remainingIssues": [],
+        "video": {
+          "file": "video.mp4",
+          "sizeBytes": 1369168,
+          "durationSec": 15,
+          "width": 1080,
+          "height": 1080
+        },
+        "contactSheet": "sheet.png",
+        "totalMs": 6106,
+        "scenes": [
+          {
+            "id": "01-hook",
+            "kind": "hook",
+            "durationSec": 2.34,
+            "headline": "Train like you mean it."
+          },
+          {
+            "id": "02-feature",
+            "kind": "feature",
+            "durationSec": 4.22,
+            "headline": "Plans that adapt to you."
+          },
+          {
+            "id": "03-feature",
+            "kind": "feature",
+            "durationSec": 3.75,
+            "headline": "Real coaching, in your pocket."
+          },
+          {
+            "id": "04-stat",
+            "kind": "stat",
+            "durationSec": 1.88,
+            "headline": "more consistent training"
+          },
+          {
+            "id": "05-cta",
+            "kind": "cta",
+            "durationSec": 2.81,
+            "headline": "Start with Pulse"
+          }
+        ]
+      }
+    }
+  ],
+  "storyboardVersions": [
+    "storyboard.v1.json",
+    "storyboard.v2.json"
+  ]
+}

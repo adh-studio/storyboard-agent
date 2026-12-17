@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "title": "Pulse: 15s bold teaser (1:1)",
+  "brief": "15s square ad for a running club app, bold and energetic",
+  "format": "1:1",
+  "fps": 30,
+  "durationSec": 15,
+  "style": "bold",
+  "palette": {
+    "background": "#0f1215",
+    "surface": "#1d2226",
+    "primary": "#f63528",
+    "accent": "#ffdb3d",
+    "text": "#f6f8f9",
+    "onPrimary": "#000000"
+  },
+  "brand": {
+    "name": "Pulse",
+    "tagline": "Stop guessing. Start training."
+  },
+  "audio": {
+    "enabled": true,
+    "bpm": 128
+  },
+  "mockupRows": [
+    "Tempo run, 6 km",
+    "Upper body, 40 min",
+    "Mobility, 15 min"
+  ],
+  "scenes": [
+    {
+      "id": "01-hook",
+      "kind": "hook",
+      "durationSec": 2.34375,
+      "headline": "Train like you mean it.",
+      "visual": "orbs",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "wipe",
+        "durationSec": 0.34
+      }
+    },
+    {
+      "id": "02-feature",
+      "kind": "feature",
+      "durationSec": 4.21875,
+      "headline": "Plans that adapt to you.",
+      "subline": "Every session adjusts to how you recover.",
+      "visual": "phone",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "slide",
+        "durationSec": 0.34
+      }
+    },
+    {
+      "id": "03-feature",
+      "kind": "feature",
+      "durationSec": 3.75,
+      "headline": "Real coaching, in your pocket.",
+      "subline": "Form tips and pacing, live.",
+      "visual": "phone",
+      "background": "surface",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "wipe",
+        "durationSec": 0.34
+      }
+    },
+    {
+      "id": "04-stat",
+      "kind": "stat",
+      "durationSec": 1.875,
+      "headline": "more consistent training",
+      "stat": {
+        "value": 3,
+        "suffix": "x"
+      },
+      "visual": "bars",
+      "background": "base",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "slide",
+        "durationSec": 0.34
+      }
+    },
+    {
+      "id": "05-cta",
+      "kind": "cta",
+      "durationSec": 2.8125,
+      "headline": "Start with Pulse",
+      "subline": "First month free",
+      "visual": "orbs",
+      "background": "primary",
+      "textScale": 1,
+      "transitionOut": {
+        "type": "wipe",
+        "durationSec": 0.34
+      }
+    }
+  ]
+}

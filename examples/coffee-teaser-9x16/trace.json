@@ -1,0 +1,451 @@
+{
+  "runId": "2026-12-17T11-49-13-mt67x",
+  "brief": "30s product teaser for a coffee app, playful, 9:16",
+  "planner": {
+    "name": "deterministic"
+  },
+  "options": {
+    "render": true,
+    "scale": 1,
+    "maxRenders": 3,
+    "maxPlanRevisions": 4
+  },
+  "createdAt": "2026-12-17T11:49:13.706Z",
+  "steps": [
+    {
+      "index": 0,
+      "kind": "parse",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:13.706Z",
+      "durationMs": 0,
+      "status": "ok",
+      "summary": "30s 9:16 playful, category coffee, music on",
+      "data": {
+        "text": "30s product teaser for a coffee app, playful, 9:16",
+        "format": "9:16",
+        "durationSec": 30,
+        "style": "playful",
+        "audio": true,
+        "category": "coffee",
+        "subject": "coffee app",
+        "productNoun": "app",
+        "sources": {
+          "format": "brief",
+          "durationSec": "brief",
+          "style": "brief",
+          "audio": "default",
+          "category": "brief"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "kind": "plan",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:13.707Z",
+      "durationMs": 0,
+      "status": "ok",
+      "summary": "deterministic planner drafted 6 scenes",
+      "data": {
+        "version": 1,
+        "title": "Brewly: 30s playful teaser (9:16)",
+        "brief": "30s product teaser for a coffee app, playful, 9:16",
+        "format": "9:16",
+        "fps": 30,
+        "durationSec": 30,
+        "style": "playful",
+        "palette": {
+          "background": "#fdf3e7",
+          "surface": "#fefdfb",
+          "primary": "#ef7c2e",
+          "accent": "#49c8df",
+          "text": "#141734",
+          "onPrimary": "#ffffff"
+        },
+        "brand": {
+          "name": "Brewly",
+          "tagline": "Your morning, sorted."
+        },
+        "audio": {
+          "enabled": true,
+          "bpm": 116
+        },
+        "mockupRows": [
+          "Oat flat white",
+          "Cinnamon bun",
+          "Cold brew, large"
+        ],
+        "scenes": [
+          {
+            "id": "01-hook",
+            "kind": "hook",
+            "durationSec": 3.62069,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "slide",
+              "durationSec": 0.5
+            },
+            "headline": "Coffee, minus the queue.",
+            "visual": "orbs",
+            "background": "base"
+          },
+          {
+            "id": "02-feature",
+            "kind": "feature",
+            "durationSec": 6.206897,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "wipe",
+              "durationSec": 0.5
+            },
+            "headline": "Every tenth cup is on us.",
+            "subline": "Stamps fill up on their own.",
+            "visual": "phone",
+            "background": "base"
+          },
+          {
+            "id": "03-feature",
+            "kind": "feature",
+            "durationSec": 6.206897,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "slide",
+              "durationSec": 0.5
+            },
+            "headline": "Order ahead. Skip the line.",
+            "subline": "Your usual is ready when you walk in.",
+            "visual": "phone",
+            "background": "surface"
+          },
+          {
+            "id": "04-stat",
+            "kind": "stat",
+            "durationSec": 3.62069,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "wipe",
+              "durationSec": 0.5
+            },
+            "headline": "from tap to cup",
+            "stat": {
+              "value": 90,
+              "suffix": "s"
+            },
+            "visual": "bars",
+            "background": "base"
+          },
+          {
+            "id": "05-list",
+            "kind": "list",
+            "durationSec": 6.206897,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "slide",
+              "durationSec": 0.5
+            },
+            "headline": "Made for regulars",
+            "items": [
+              "Order ahead",
+              "Earn free cups",
+              "Find a café nearby"
+            ],
+            "visual": "chips",
+            "background": "surface"
+          },
+          {
+            "id": "06-cta",
+            "kind": "cta",
+            "durationSec": 4.137931,
+            "textScale": 1,
+            "transitionOut": {
+              "type": "wipe",
+              "durationSec": 0.5
+            },
+            "headline": "Get Brewly",
+            "subline": "Free on iOS and Android",
+            "visual": "orbs",
+            "background": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "kind": "schema",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:13.707Z",
+      "durationMs": 3,
+      "status": "ok",
+      "summary": "Shot list matches the schema"
+    },
+    {
+      "index": 3,
+      "kind": "guardrails",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:13.718Z",
+      "durationMs": 0,
+      "status": "fail",
+      "summary": "2 errors: LOW_CONTRAST [06-cta], LOW_CONTRAST [06-cta]",
+      "data": {
+        "passed": false,
+        "issues": [
+          {
+            "code": "LOW_CONTRAST",
+            "severity": "error",
+            "sceneId": "06-cta",
+            "message": "Headline contrast 2.77:1 is below 3:1.",
+            "data": {
+              "ratio": 2.7658303807409643,
+              "min": 3,
+              "target": "headline"
+            }
+          },
+          {
+            "code": "LOW_CONTRAST",
+            "severity": "error",
+            "sceneId": "06-cta",
+            "message": "Body text contrast 2.28:1 is below 4.5:1.",
+            "data": {
+              "ratio": 2.2795227491865715,
+              "min": 4.5,
+              "target": "body"
+            }
+          }
+        ],
+        "checks": [
+          {
+            "name": "total duration",
+            "passed": true
+          },
+          {
+            "name": "scene structure",
+            "passed": true
+          },
+          {
+            "name": "readability",
+            "passed": true
+          },
+          {
+            "name": "contrast",
+            "passed": false
+          },
+          {
+            "name": "safe area",
+            "passed": true
+          },
+          {
+            "name": "transitions",
+            "passed": true
+          },
+          {
+            "name": "beat sync",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "kind": "revise",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:13.719Z",
+      "durationMs": 1,
+      "status": "ok",
+      "summary": "1 change(s)",
+      "data": {
+        "changes": [
+          "palette.onPrimary: #ffffff -> #151515 for contrast on primary (Headline contrast 2.77:1 is below 3:1.)"
+        ],
+        "fixing": [
+          "LOW_CONTRAST [06-cta]",
+          "LOW_CONTRAST [06-cta]"
+        ],
+        "version": "v2"
+      }
+    },
+    {
+      "index": 5,
+      "kind": "guardrails",
+      "iteration": 0,
+      "startedAt": "2026-12-17T11:49:13.720Z",
+      "durationMs": 0,
+      "status": "ok",
+      "summary": "All 7 checks passed",
+      "data": {
+        "passed": true,
+        "issues": [],
+        "checks": [
+          {
+            "name": "total duration",
+            "passed": true
+          },
+          {
+            "name": "scene structure",
+            "passed": true
+          },
+          {
+            "name": "readability",
+            "passed": true
+          },
+          {
+            "name": "contrast",
+            "passed": true
+          },
+          {
+            "name": "safe area",
+            "passed": true
+          },
+          {
+            "name": "transitions",
+            "passed": true
+          },
+          {
+            "name": "beat sync",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "kind": "render",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:49:13.925Z",
+      "durationMs": 25342,
+      "status": "ok",
+      "summary": "900 frames at 1080x1920 in 25.3s",
+      "data": {
+        "videoPath": "runs/2026-12-17T11-49-13-mt67x/video.mp4",
+        "audioPath": "runs/2026-12-17T11-49-13-mt67x/music.wav",
+        "width": 1080,
+        "height": 1920,
+        "frames": 900,
+        "elapsedMs": 25340,
+        "layout": "6 scenes measured",
+        "browserErrors": []
+      }
+    },
+    {
+      "index": 7,
+      "kind": "qa",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:49:39.267Z",
+      "durationMs": 365,
+      "status": "ok",
+      "summary": "All 4 QA checks passed",
+      "data": {
+        "passed": true,
+        "issues": [],
+        "checks": [
+          {
+            "name": "container",
+            "passed": true,
+            "detail": "h264 1080x1920, 30.00s"
+          },
+          {
+            "name": "blank frames",
+            "passed": true,
+            "detail": "60 frames sampled, 0 blank"
+          },
+          {
+            "name": "text layout",
+            "passed": true,
+            "detail": "6/6 scenes measured, max fill 0.978"
+          },
+          {
+            "name": "audio sync",
+            "passed": true,
+            "detail": "5/5 cuts on an audio onset (68 onsets detected)"
+          }
+        ],
+        "metrics": {
+          "sizeBytes": 3358169,
+          "codec": "h264",
+          "width": 1080,
+          "height": 1920,
+          "durationSec": 30,
+          "sampledFrames": 60,
+          "minFrameStd": 9.36,
+          "blankFrames": [],
+          "layoutScenes": 6,
+          "maxTextRatio": 0.978,
+          "cutsOnBeat": 5,
+          "cuts": 5
+        }
+      }
+    },
+    {
+      "index": 8,
+      "kind": "report",
+      "iteration": 1,
+      "startedAt": "2026-12-17T11:49:39.632Z",
+      "durationMs": 324,
+      "status": "ok",
+      "summary": "Rendered and passed QA after 1 render(s)",
+      "data": {
+        "runId": "2026-12-17T11-49-13-mt67x",
+        "passed": true,
+        "headline": "Rendered and passed QA after 1 render(s)",
+        "planner": "deterministic",
+        "renders": 1,
+        "revisions": 1,
+        "guardrailsFirstPass": false,
+        "guardrailsPassed": true,
+        "qaPassed": true,
+        "qaFirstPass": true,
+        "remainingIssues": [],
+        "video": {
+          "file": "video.mp4",
+          "sizeBytes": 3358169,
+          "durationSec": 30,
+          "width": 1080,
+          "height": 1920
+        },
+        "contactSheet": "sheet.png",
+        "totalMs": 25711,
+        "scenes": [
+          {
+            "id": "01-hook",
+            "kind": "hook",
+            "durationSec": 3.62,
+            "headline": "Coffee, minus the queue."
+          },
+          {
+            "id": "02-feature",
+            "kind": "feature",
+            "durationSec": 6.21,
+            "headline": "Every tenth cup is on us."
+          },
+          {
+            "id": "03-feature",
+            "kind": "feature",
+            "durationSec": 6.21,
+            "headline": "Order ahead. Skip the line."
+          },
+          {
+            "id": "04-stat",
+            "kind": "stat",
+            "durationSec": 3.62,
+            "headline": "from tap to cup"
+          },
+          {
+            "id": "05-list",
+            "kind": "list",
+            "durationSec": 6.21,
+            "headline": "Made for regulars"
+          },
+          {
+            "id": "06-cta",
+            "kind": "cta",
+            "durationSec": 4.14,
+            "headline": "Get Brewly"
+          }
+        ]
+      }
+    }
+  ],
+  "storyboardVersions": [
+    "storyboard.v1.json",
+    "storyboard.v2.json"
+  ]
+}

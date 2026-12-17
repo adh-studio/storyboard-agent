@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "issues": [],
+  "checks": [
+    {
+      "name": "container",
+      "passed": true,
+      "detail": "h264 1920x1080, 20.00s"
+    },
+    {
+      "name": "blank frames",
+      "passed": true,
+      "detail": "40 frames sampled, 0 blank"
+    },
+    {
+      "name": "text layout",
+      "passed": true,
+      "detail": "5/5 scenes measured, max fill 0.872"
+    },
+    {
+      "name": "audio sync",
+      "passed": true,
+      "detail": "4/4 cuts on an audio onset (30 onsets detected)"
+    }
+  ],
+  "metrics": {
+    "sizeBytes": 2468198,
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "durationSec": 20,
+    "sampledFrames": 40,
+    "minFrameStd": 13.82,
+    "blankFrames": [],
+    "layoutScenes": 5,
+    "maxTextRatio": 0.872,
+    "cutsOnBeat": 4,
+    "cuts": 4
+  }
+}
