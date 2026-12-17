@@ -1,0 +1,12 @@
+node_modules/
+dist/
+web/dist/
+out/
+.cache/
+runs/
+*.log
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
