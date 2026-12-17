@@ -1,5 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import { parseBrief, type BriefOptions } from "../core/brief";
 import { reviseDeterministic } from "../core/critic";
 import { runGuardrails, type GuardrailReport, type Issue } from "../core/guardrails";
@@ -11,7 +12,8 @@ import type { Planner } from "../providers/types";
 import type { QAReport } from "../qa/qa";
 import { buildReport, renderTraceHtml, type RunReport } from "./report";
 
-export const RUNS_DIR = resolve(process.env.STORYBOARD_RUNS_DIR ?? join(process.cwd(), "runs"));
+/** Where runs are stored: $STORYBOARD_RUNS_DIR, or runs/ at the repo root (independent of the cwd, for MCP clients). */
+export const RUNS_DIR = resolve(process.env.STORYBOARD_RUNS_DIR ?? join(dirname(fileURLToPath(import.meta.url)), "../../runs"));
 
 export interface AgentOptions extends BriefOptions {
   planner?: Planner;
