@@ -28,6 +28,8 @@ export interface AgentOptions extends BriefOptions {
   runsDir?: string;
   onStep?: (step: TraceStep) => void;
   onProgress?: (stage: string, progress: number) => void;
+  /** Called with every new version of the shot list (draft, then each revision). */
+  onStoryboard?: (storyboard: Storyboard, version: number) => void;
   signal?: AbortSignal;
 }
 
@@ -83,6 +85,7 @@ export async function runAgent(brief: string, opts: AgentOptions = {}): Promise<
     writeFileSync(join(dir, name), JSON.stringify(sb, null, 2));
     writeFileSync(join(dir, "storyboard.json"), JSON.stringify(sb, null, 2));
     tracer.trace.storyboardVersions.push(name);
+    opts.onStoryboard?.(sb, version);
   };
 
   // 1. Brief -> structured parameters.

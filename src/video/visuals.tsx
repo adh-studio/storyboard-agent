@@ -175,6 +175,38 @@ export const Shapes: React.FC<BgProps> = ({ palette, bg, globalFrame, bpm, pulse
   );
 };
 
+/** Glowing orbit with satellites (tech hook and CTA). */
+export const Orbit: React.FC<BgProps> = ({ palette, bg, globalFrame, bpm, pulse, style }) => {
+  const { width, height, fps } = useVideoConfig();
+  const frame = useCurrentFrame();
+  const appear = enterProgress(frame, fps, style, 0);
+  const t = globalFrame / fps;
+  const p = pulse ? beatPulse(globalFrame, fps, bpm, 8) : 0;
+  const onPrimary = bg.toLowerCase() === palette.primary.toLowerCase();
+  const line = onPrimary ? withAlpha(palette.onPrimary === "#ffffff" ? "#ffffff" : palette.onPrimary, 0.28) : withAlpha(palette.primary, 0.55);
+  const glow = onPrimary ? palette.accent : palette.primary;
+  const cx = width * 0.5;
+  const cy = height > width ? height * 0.84 : height * 0.92;
+  const r = Math.max(width, height) * 0.36;
+  const sats = [0, 1, 2].map((i) => {
+    const a = t * (0.35 + i * 0.12) + i * 2.1;
+    return { x: cx + Math.cos(a) * r * (1 + i * 0.22), y: cy + Math.sin(a) * r * (1 + i * 0.22) * 0.38, i };
+  });
+  return (
+    <AbsoluteFill style={{ opacity: appear }}>
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% ${(cy / height) * 100}%, ${withAlpha(glow, 0.32 + 0.1 * p)} 0%, transparent 55%)` }} />
+      <svg width={width} height={height}>
+        {[1, 1.22, 1.44].map((k, i) => (
+          <ellipse key={k} cx={cx} cy={cy} rx={r * k} ry={r * k * 0.38} fill="none" stroke={line} strokeWidth={i === 0 ? 3 : 1.5} strokeDasharray={i === 2 ? "6 14" : undefined} />
+        ))}
+        {sats.map((s) => (
+          <circle key={s.i} cx={s.x} cy={s.y} r={width * (0.012 + 0.004 * s.i) * (1 + 0.25 * p)} fill={s.i === 1 ? palette.accent : onPrimary ? palette.onPrimary : palette.text} />
+        ))}
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
 /** Giant outlined words drifting sideways behind the text (bold hook and CTA). */
 export const Marquee: React.FC<BgProps & { word: string; typo: Typography }> = ({ palette, bg, globalFrame, word, typo }) => {
   const { width, height, fps } = useVideoConfig();
@@ -218,7 +250,14 @@ export const BackgroundVisual: React.FC<BgProps & { visual: string; kind: string
 }) => {
   if (visual === "none") return null;
   const hero = kind === "hook" || kind === "cta";
-  if (props.style === "tech" || visual === "grid") return <Grid {...props} />;
+  if (props.style === "tech" || visual === "grid") {
+    return (
+      <>
+        <Grid {...props} />
+        {hero ? <Orbit {...props} /> : null}
+      </>
+    );
+  }
   if (props.style === "minimal" || visual === "rings") {
     return (
       <>
@@ -313,7 +352,7 @@ export const Phone: React.FC<PhoneProps> = ({ variant, box, palette, style, typo
           }}
         >
           <div style={{ width: u * 30, height: u * 3, borderRadius: u, background: withAlpha(palette.onPrimary, 0.55), marginBottom: u * 3 }} />
-          <div style={{ fontFamily: typo.body, fontWeight: 700, fontSize: u * 7.2, color: palette.onPrimary, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{rows[0] ?? brand}</div>
+          <div style={{ fontFamily: typo.display, fontWeight: typo.displayWeight, fontSize: u * 7.6, letterSpacing: "-0.02em", color: palette.onPrimary, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{rows[0] ?? brand}</div>
         </div>
         {rows.slice(1, 4).map((r, i) => (
           <div

@@ -140,6 +140,13 @@ export const SceneView: React.FC<Props> = ({ sb, scene, entry, startFrame }) => 
 
   return (
     <AbsoluteFill style={{ background: colors.bg, overflow: "hidden" }}>
+      {scene.background === "primary" ? (
+        <AbsoluteFill
+          style={{
+            background: `linear-gradient(150deg, ${withAlpha("#ffffff", 0.16)} 0%, ${withAlpha("#ffffff", 0)} 45%, ${withAlpha("#000000", 0.14)} 100%)`,
+          }}
+        />
+      ) : null}
       <AbsoluteFill style={{ scale: drift }}>
         <BackgroundVisual
           visual={scene.visual}
@@ -232,6 +239,7 @@ export const SceneView: React.FC<Props> = ({ sb, scene, entry, startFrame }) => 
             lineHeight: typo.lineHeight,
             letterSpacing: `${typo.letterSpacingEm}em`,
             maxWidth: "100%",
+            textWrap: "balance",
           }}
         >
           {words.map((w, i) => {
@@ -285,6 +293,7 @@ export const SceneView: React.FC<Props> = ({ sb, scene, entry, startFrame }) => 
               color: colors.subtle,
               marginTop: L.gap,
               maxWidth: "100%",
+              textWrap: "pretty",
               opacity: p(6 + wordsDone),
               translate: `0px ${(1 - p(6 + wordsDone)) * 30 * unit}px`,
             }}

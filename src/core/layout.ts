@@ -73,7 +73,7 @@ export const BOXED_VISUALS: ReadonlySet<Visual> = new Set(["phone", "bars"]);
 
 const HEADLINE_BASE: Record<Format, Record<SceneKind, number>> = {
   "9:16": { hook: 150, feature: 110, stat: 78, list: 104, cta: 140 },
-  "16:9": { hook: 140, feature: 100, stat: 70, list: 96, cta: 130 },
+  "16:9": { hook: 164, feature: 104, stat: 72, list: 100, cta: 150 },
   "1:1": { hook: 112, feature: 84, stat: 60, list: 78, cta: 104 },
 };
 const SUBLINE_BASE: Record<Format, number> = { "9:16": 46, "16:9": 40, "1:1": 36 };
