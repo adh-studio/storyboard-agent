@@ -1,0 +1,24 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
+      # Rendering needs a headless Chrome download and several minutes of CPU,
+      # so CI runs everything except the real renders. Run them locally with `npm test`.
+      - run: npm test
+        env:
+          SKIP_RENDER_TESTS: "1"
+      - run: npm run eval -- --no-render

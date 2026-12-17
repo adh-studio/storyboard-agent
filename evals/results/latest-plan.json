@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-17T11:59:24.772Z",
+  "scores": {
+    "cases": 11,
+    "planner": "deterministic",
+    "schemaValid": 11,
+    "expectationsMet": 11,
+    "guardrailsFirstPass": 3,
+    "guardrailsPassed": 11
+  },
+  "rows": [
+    {
+      "id": "coffee-teaser",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": false,
+      "guardrailsPassed": true,
+      "revisions": 1,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-go292"
+    },
+    {
+      "id": "budget-launch",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": true,
+      "guardrailsPassed": true,
+      "revisions": 0,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-ppp7b"
+    },
+    {
+      "id": "running-square",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": false,
+      "guardrailsPassed": true,
+      "revisions": 1,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-x0mzw"
+    },
+    {
+      "id": "dev-platform",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": false,
+      "guardrailsPassed": true,
+      "revisions": 1,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-qxoad"
+    },
+    {
+      "id": "lemonade-yellow",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": false,
+      "guardrailsPassed": true,
+      "revisions": 1,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-spqqd"
+    },
+    {
+      "id": "language-youtube",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": false,
+      "guardrailsPassed": true,
+      "revisions": 1,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-jkpv3"
+    },
+    {
+      "id": "sneaker-drop",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": false,
+      "guardrailsPassed": true,
+      "revisions": 1,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-t1c8i"
+    },
+    {
+      "id": "meditation-silent",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": true,
+      "guardrailsPassed": true,
+      "revisions": 0,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-wlmu2"
+    },
+    {
+      "id": "travel-60",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": true,
+      "guardrailsPassed": true,
+      "revisions": 0,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-26s76"
+    },
+    {
+      "id": "long-brand",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": false,
+      "guardrailsPassed": true,
+      "revisions": 1,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-ydove"
+    },
+    {
+      "id": "food-6s",
+      "schemaValid": true,
+      "expectationsMet": true,
+      "expectationMisses": [],
+      "guardrailsFirstPass": false,
+      "guardrailsPassed": true,
+      "revisions": 2,
+      "seconds": 0,
+      "runId": "2026-12-17T11-59-24-chqeb"
+    }
+  ]
+}
