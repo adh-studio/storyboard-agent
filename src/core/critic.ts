@@ -9,26 +9,40 @@ import { allocateBeats, beatSec } from "./timeline";
  * is invalid. Every edit is recorded so the trace explains the revision.
  */
 
+/** Matches the schema's lower bound for `textScale`. */
+const MIN_TEXT_SCALE = 0.5;
+
 const FILLER = new Set(["your", "the", "a", "an", "every", "single", "really", "just", "all", "very", "actually", "that", "so"]);
 
-/** Shortens text to at most `max` characters without cutting a word in half. */
-export function compressText(text: string, max: number): string {
+/**
+ * Shortens text to at most `max` characters without cutting a word in half.
+ * Words in `keep` (the brand name) are never dropped.
+ */
+export function compressText(text: string, max: number, keep: string[] = []): string {
   if (text.length <= max) return text;
+  const protectedWords = new Set(keep.flatMap((k) => k.toLowerCase().split(/\s+/)));
+  const norm = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  const isKept = (w: string) => protectedWords.has(norm(w));
   const words = text.split(/\s+/);
   // Drop filler words first (from the end, keep the first word).
   for (let i = words.length - 1; i > 0 && words.join(" ").length > max; i--) {
-    if (FILLER.has(words[i]!.toLowerCase().replace(/[^a-z]/g, ""))) words.splice(i, 1);
+    if (FILLER.has(norm(words[i]!)) && !isKept(words[i]!)) words.splice(i, 1);
   }
   let out = words.join(" ");
   if (out.length <= max) return out;
+  // Then keep words from the start while they fit, always keeping protected words.
   const kept: string[] = [];
+  let len = words.filter(isKept).join(" ").length;
   for (const w of words) {
-    if ([...kept, w].join(" ").length > max) break;
-    kept.push(w);
+    if (isKept(w)) kept.push(w);
+    else if (len + w.length + 1 <= max) {
+      kept.push(w);
+      len += w.length + 1;
+    }
   }
   out = kept.join(" ").replace(/[,;:\s-]+$/, "");
   if (!/[.!?]$/.test(out) && /[.!?]$/.test(text)) out += ".";
-  return out.length <= max ? out : out.slice(0, max);
+  return out;
 }
 
 function toBeats(sb: Storyboard): number[] {
@@ -149,7 +163,7 @@ export function reviseDeterministic(input: Storyboard, issues: Issue[]): { story
         const field = issue.data?.field === "subline" ? "subline" : "headline";
         const max = Number(issue.data?.max ?? 40);
         const before = scene[field] ?? "";
-        const after = compressText(before, max);
+        const after = compressText(before, max, [sb.brand.name]);
         if (after !== before) {
           scene[field] = after;
           changes.push(`${scene.id}: shortened ${field} "${before}" to "${after}".`);
@@ -190,7 +204,8 @@ export function reviseDeterministic(input: Storyboard, issues: Issue[]): { story
         if (!scene || !once(`fit-${scene.id}`)) break;
         const ratio = Math.max(1.02, Number(issue.data?.ratio ?? 1.1));
         const before = scene.textScale;
-        const next = Math.max(0.6, Math.round(before * Math.min(0.92, 0.96 / ratio) * 100) / 100);
+        // Scale down just enough to fit (with 4% margin), never below the schema minimum.
+        const next = Math.max(MIN_TEXT_SCALE, Math.floor(before * Math.min(0.94, 0.96 / ratio) * 100) / 100);
         if (next < before) {
           scene.textScale = next;
           changes.push(`${scene.id}: text scale ${before} -> ${next} (${issue.code === "TEXT_OVERFLOW" ? "measured" : "estimated"} overflow ${Math.round(ratio * 100)}%).`);
@@ -198,7 +213,7 @@ export function reviseDeterministic(input: Storyboard, issues: Issue[]): { story
           changes.push(`${scene.id}: dropped subline "${scene.subline}" (text already at minimum scale).`);
           scene.subline = undefined;
         } else {
-          const h = compressText(scene.headline, Math.max(12, Math.floor(scene.headline.length * 0.75)));
+          const h = compressText(scene.headline, Math.max(12, Math.floor(scene.headline.length * 0.75)), [sb.brand.name]);
           changes.push(`${scene.id}: shortened headline to "${h}" (text already at minimum scale).`);
           scene.headline = h;
         }
@@ -218,7 +233,7 @@ export function reviseDeterministic(input: Storyboard, issues: Issue[]): { story
             changes.push(`${scene.id}: dropped list item "${scene.items[2]}" to fit reading time.`);
             scene.items = scene.items.slice(0, 2);
           } else {
-            const h = compressText(scene.headline, Math.max(10, Math.floor(scene.headline.length * 0.7)));
+            const h = compressText(scene.headline, Math.max(10, Math.floor(scene.headline.length * 0.7)), [sb.brand.name]);
             if (h !== scene.headline) {
               changes.push(`${scene.id}: shortened headline to "${h}" to fit reading time.`);
               scene.headline = h;

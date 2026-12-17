@@ -18,6 +18,11 @@ function fixUntilPass(sb: ReturnType<typeof plannedStoryboard>, rounds = 4) {
 }
 
 describe("compressText", () => {
+  it("never drops the brand name while shortening", () => {
+    const out = compressText("Listen on Supersonicwavefest today", 14, ["Supersonicwavefest"]);
+    expect(out).toContain("Supersonicwavefest");
+  });
+
   it("keeps short text and never cuts a word", () => {
     expect(compressText("Short.", 20)).toBe("Short.");
     const out = compressText("Your usual is ready the moment you walk in", 24);

@@ -51,23 +51,35 @@ function sourceHash(): string {
   return h.digest("hex").slice(0, 12);
 }
 
-let bundlePromise: Promise<string> | undefined;
+const bundling = new Map<string, Promise<string>>();
 
 export function getBundle(onProgress?: (p: number) => void): Promise<string> {
-  if (!bundlePromise) {
-    bundlePromise = (async () => {
-      const dir = join(CACHE, `bundle-${sourceHash()}`);
-      if (existsSync(join(dir, "index.html"))) return dir;
+  // The hash is recomputed on every call: a long-running server must pick up
+  // source edits, and another process may have pruned an older bundle.
+  const dir = join(CACHE, `bundle-${sourceHash()}`);
+  if (existsSync(join(dir, "index.html"))) return Promise.resolve(dir);
+  let pending = bundling.get(dir);
+  if (!pending) {
+    pending = (async () => {
       mkdirSync(CACHE, { recursive: true });
-      for (const old of readdirSync(CACHE)) if (old.startsWith("bundle-")) rmSync(join(CACHE, old), { recursive: true, force: true });
-      const tmp = `${dir}.tmp`;
+      const tmp = `${dir}.tmp-${process.pid}-${Date.now()}`;
       await bundle({ entryPoint: ENTRY, outDir: tmp, onProgress: (p) => onProgress?.(p / 100) });
-      renameSync(tmp, dir);
+      if (existsSync(join(dir, "index.html"))) {
+        rmSync(tmp, { recursive: true, force: true }); // another process won the race
+      } else {
+        rmSync(dir, { recursive: true, force: true });
+        renameSync(tmp, dir);
+      }
+      // Prune bundles of older sources (best effort, never the current one).
+      for (const old of readdirSync(CACHE)) {
+        const path = join(CACHE, old);
+        if (old.startsWith("bundle-") && path !== dir && !old.includes(".tmp-")) rmSync(path, { recursive: true, force: true });
+      }
       return dir;
-    })();
-    bundlePromise.catch(() => (bundlePromise = undefined));
+    })().finally(() => bundling.delete(dir));
+    bundling.set(dir, pending);
   }
-  return bundlePromise;
+  return pending;
 }
 
 export async function renderStoryboard(sb: Storyboard, opts: RenderOptions): Promise<RenderResult> {
